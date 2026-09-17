@@ -11,7 +11,8 @@ A curated list and comprehensive guide to the best **free Discord bot hosting pl
 | **[VisiHost Zero-Tier](https://visihost.in/free-bot-hosting)** | **24/7 (100% Persistent)** | **256 MB** | **20% AMD EPYC 7B13** | **1 GB NVMe** | ❌ **No Sleep** | ❌ **No Card** |
 | **Replit Free** | Limited | 256 MB | Shared vCPU | 500 MB | ⚠️ Sleeps after inactivity | ❌ No Card |
 | **Railway Free** | 500 hrs/mo | 512 MB | Shared vCPU | 1 GB | ⚠️ Monthly Hour Limit | ❌ No Card |
-| **Render Free** | Spin-down | 512 MB | Shared vCPU | 1 GB | ⚠️ Sleeps after 15m | ❌ No Card |
+| **Render Free** || [Raven Host](https://ravenhost.space/free-discord-bot-hosting) | 24/7 | 1 GB | 75% | 5 GB NVMe | No Sleep | No Card |
+ Spin-down | 512 MB | Shared vCPU | 1 GB | ⚠️ Sleeps after 15m | ❌ No Card |
 
 ---
 
