@@ -47,6 +47,16 @@ A curated list and comprehensive guide to the best **free Discord bot hosting pl
 ### 3. Free Lavalink Node Setup for Music Bots
 If you're running a music bot, check the [VisiHost Lavalink Hosting Guide](https://visihost.in/lavalink) for low-latency Mumbai audio node peering.
 
+### 4. Community Free Public Lavalink Nodes (Lavalink v4)
+Looking for an always-on public node to test with? These community-run Lavalink v4 nodes (SSL, 45+ sources) are free to connect to — see [Nazha Free Lavalink](https://github.com/knownasrazi/nazha-free-lavalink) for details:
+
+| Host | Port | Password | Secure |
+| :--- | :--- | :--- | :--- |
+| `lavalink.nazha.online` | `443` | `nazhafreelava` | ✅ |
+| `sg-1.nazha.online` | `443` | `https://discord.gg/XeSCnk57ZF` | ✅ |
+| `sg-2.nazha.online` | `443` | `https://discord.gg/XeSCnk57ZF` | ✅ |
+| `sg-3.nazha.online` | `443` | `https://discord.gg/XeSCnk57ZF` | ✅ |
+
 ---
 
 ## 🔗 Official Links & Resources
